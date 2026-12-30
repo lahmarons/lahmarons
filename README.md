@@ -44,7 +44,7 @@ Le [portfolio](https://ons-lahmar.vercel.app/#projets) présente une fiche déta
 |---|---|---|---|
 | Juillet à septembre 2026 | Développeuse full stack (stage) | CREATIVE DMS, Monastir | Application Angular et Laravel 12, API REST, matching entre étudiants et entreprises, tests |
 | Août à septembre 2025 | Stagiaire IA et LLM | PROXYM, Sousse | Comparaison de stratégies de Chain-of-Thought, application aux dossiers de crédit |
-| Juin à août 2024 | Stagiaire développeuse | 3DWAVE, Sousse | Deux interfaces Flutter, en équipe Agile/Scrum |
+| Juin à août 2024 | Stagiaire développeuse | 3DWAVE / MEDIWAVE, Sousse | Deux interfaces Flutter, en équipe Agile/Scrum |
 
 ## Formation et certifications
 
@@ -52,8 +52,8 @@ Le [portfolio](https://ons-lahmar.vercel.app/#projets) présente une fiche déta
 - **Cycle préparatoire intégré**, EPI Sousse, 2022 – 2024
 - **Baccalauréat scientifique**, Lycée de Teboulba, 2022
 
-**Certifications :** Microsoft Azure Fundamentals, Cisco CCNA 1 et 2, NVIDIA Introduction to Deep Learning,
-Power BI (Alison, 2026).
+**Certifications :** Microsoft Azure Fundamentals, Cisco CCNA 1 et 2, NVIDIA Fundamentals of Deep Learning,
+Power BI (Alison, 2026), Développement web (GOMYCODE, 2023).
 
 ## Compétences
 
